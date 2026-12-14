@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/.cache/
+
+# React build
+frontend/build/
+
+# Environment / secrets
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# Database temporary files & logs
+*.db-wal
+*.db-shm
+*.log
+test_consultation.pdf
